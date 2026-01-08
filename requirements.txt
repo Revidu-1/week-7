@@ -1,0 +1,11 @@
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+transformers>=4.30.0
+torch>=2.0.0
+numpy>=1.24.0
+tiktoken>=0.5.0
+openai>=1.0.0
+langchain>=0.0.350
+langchain-openai>=0.0.2
+langchain-community>=0.0.20
+langgraph>=0.0.40
